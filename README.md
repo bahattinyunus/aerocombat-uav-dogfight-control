@@ -7,6 +7,9 @@
 
 # 🦅 KARTAL - TEKNOFEST Savaşan İHA Otonom İt Dalaşı ve Görev Kontrol Sistemi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
